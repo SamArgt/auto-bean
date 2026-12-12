@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "inputs": {
-    "package.json": "0b663de172bf18b202978f70d84fdff25adc7cd39ef12defa6882c1955a0b810",
-    "package-lock.json": "ed5539254fbac79817d4e4a013cbc3c00ff81727ca87973a4a7abbb6b2c86222",
+    "package.json": "af73d388cb4695f26b66c6375cbe7a5e604110d8b14db04e1af5fbdfa06c1cfe",
+    "package-lock.json": "541b3fab9e9dde7232cb7d5d049ad7bea9ae579d1003ae7d8930d7b0fc22ad22",
     "tsconfig.json": "f253b3e17bdca47759a8a0f17ff5740ca35cc0f7f69baa88d50c7c20b6bbbb1d",
     "build.mjs": "771ecaa646eaaa92d87c80b51fab191afeacf5da115cef106927af821d4b0169",
     "src/Review.tsx": "622b6b60cc664942124c79677e78f1bdaca14ec76409a6aa9851819c875a9699",
@@ -20,5 +20,5 @@
     "src/suggestions.ts": "13b4bbaa018d093c674ae4e5414fb44a6afaf00c788448c500a6aafed0e3a891",
     "src/types.ts": "a2fbc56f172ae21609d6161ec2879a19cbbb8258c09e2d498483327bb0869c5a"
   },
-  "bundle_sha256": "0079c2fcdcc877513857d7520d48a6bde4af1639588173fa79f6b700ecc48b95"
+  "bundle_sha256": "749b6ad86e703431b203f41ae2d0481999d2e30cfdcd8b59d5d3d8159f4dec43"
 }
