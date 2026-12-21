@@ -1,6 +1,6 @@
 [project]
 name = "auto-bean-dev"
-version = "0.2.77"
+version = "0.2.78"
 description = "Development tooling for the auto-bean Codex plugin."
 requires-python = ">=3.15.3,<3.16"
 dependencies = []
@@ -13,16 +13,16 @@ dev = [
     "beancount>=3.2.3",
     "mypy>=2.5.0,<3",
     "pytest>=9.2.0,<10",
-    "ruff>=0.17.7,<0.18",
+    "ruff>=0.17.8,<0.18",
     "pyyaml>=6.0.5,<7",
-    "types-pyyaml>=6.0.12.20261215,<7",
+    "types-pyyaml>=6.0.12.20261220,<7",
     "jsonschema>=4.26.0,<5",
-    "types-jsonschema>=4.26.0.20261006,<5",
-    "mcp>=2.3.0,<3",
+    "types-jsonschema>=4.26.0.20261220,<5",
+    "mcp>=2.4.0,<3",
 ]
 eval = [
     "beancount>=3.2.3",
-    "harbor==0.28.0",
+    "harbor==0.30.0",
     "reportlab>=5.1.3",
 ]
 

@@ -1,7 +1,7 @@
 {
   "name": "auto-bean-import-review",
   "private": true,
-  "version": "0.2.77",
+  "version": "0.2.78",
   "type": "module",
   "packageManager": "npm@12.2.3",
   "scripts": {
@@ -22,7 +22,7 @@
     "esbuild": "0.28.2",
     "jsdom": "31.3.0",
     "prettier": "3.10.3",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   }
 }
