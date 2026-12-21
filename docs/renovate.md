@@ -128,14 +128,14 @@ Dashboard before Renovate creates a branch. They have no version ceiling and are
 not disabled. New versions remain visible in the dashboard. Supported patch
 updates continue through the normal workflow.
 
-| Upgrade | Current blocker | Check before approval |
+| Upgrade | Compatibility requirement | Check before approval |
 | --- | --- | --- |
-| Python 3.15 | Harbor depends on LiteLLM, which depends on `fastuuid==0.14.0`. Its PyO3 build supports Python through 3.14 and fails on 3.15. | Confirm a compatible fastuuid release. Run development and eval installation, the tests, and packaged extraction on Linux and macOS. |
-| MCP Apps v2 | `@openai/mcp-extensions@0.2.1` declares `@modelcontextprotocol/ext-apps` peer support for `^1.7.5`. | Confirm the OpenAI extension supports v2. Regenerate the lockfile, build the UI, and test host messages and file opening. |
+| Python minor release | Harbor and the extraction dependencies must support the new interpreter. | Install the development and eval groups. Run the tests and packaged extraction on Linux and macOS. |
+| MCP Apps v2 | `@openai/mcp-extensions@0.3.0` declares `@modelcontextprotocol/ext-apps` peer support for `^1.7.5`. | Confirm the OpenAI extension supports v2. Regenerate the lockfile, build the UI, and test host messages and file opening. |
 
 Renovate detects new versions. It does not determine whether these compatibility
 blockers are resolved. OpenAI extension updates still use normal dependency PRs.
-Fastuuid updates are visible in lockfile maintenance. Review their release notes
+Review the release notes for affected dependencies
 before approving the related upgrade. Do not use `allowedVersions` or disable the
 package to defer these upgrades; that would hide future candidates.
 

@@ -75,13 +75,13 @@ def load_state(path: Path) -> dict[str, Any]:
             if path.suffix in {".yml", ".yaml"}
             else json.loads(path.read_text(), object_pairs_hook=unique_mapping)
         )
-    except (yaml.YAMLError, ValueError):
+    except yaml.YAMLError, ValueError:
         invalid(f"Cannot parse {path.name}; repair syntax without discarding data.")
     if not isinstance(value, dict):
         invalid("Expected a state object.")
     try:
         json.dumps(value, allow_nan=False)
-    except (TypeError, ValueError):
+    except TypeError, ValueError:
         invalid("State contains a non-JSON value or non-finite number.")
     return dict(value)
 

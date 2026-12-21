@@ -53,7 +53,8 @@ def read_fixture(
 ) -> dict[str, Any]:
     data = json.loads(path.read_text())
     if "group_id" in data and "statements" in data:
-        return next(d for d in data["statements"] if d["source_file"] == source)
+        statements: list[dict[str, Any]] = data["statements"]
+        return next(d for d in statements if d["source_file"] == source)
     return dict(data)
 
 

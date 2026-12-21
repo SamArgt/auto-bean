@@ -35,11 +35,9 @@ def parsed_path(root: Path, source: str) -> Path:
 
 
 def read_statement(root: Path, source: str) -> dict[str, Any]:
-    return next(
-        d
-        for d in load_state(parsed_path(root, source))["statements"]
-        if d["source_file"] == source
-    )
+    group = load_state(parsed_path(root, source))
+    statements: list[dict[str, Any]] = group["statements"]
+    return next(d for d in statements if d["source_file"] == source)
 
 
 def save_statement(root: Path, source: str, data: dict[str, Any]) -> None:

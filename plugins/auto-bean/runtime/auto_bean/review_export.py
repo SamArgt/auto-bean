@@ -104,7 +104,7 @@ def validation_current(
                 ):
                     return False
         return True
-    except (WorkflowError, OSError, ValueError):
+    except WorkflowError, OSError, ValueError:
         return False
 
 

@@ -13,7 +13,7 @@ codex plugin marketplace add SamArgt/auto-bean
 codex plugin add auto-bean@auto-bean
 ```
 
-The plugin prepares its locked Python runtime on first use. Statement extraction also downloads PDF models. Initial setup needs network access; no separate API key or Node.js installation is required.
+Use a recent version of uv that can install Python 3.15.3. The plugin prepares its locked Python runtime on first use. Statement extraction also downloads PDF models. Initial setup needs network access; no separate API key or Node.js installation is required.
 
 To update, refresh the plugin in Codex or run `codex plugin marketplace upgrade auto-bean`. Open a fresh chat after refreshing.
 

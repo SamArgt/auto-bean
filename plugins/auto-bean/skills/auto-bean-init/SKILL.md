@@ -6,7 +6,7 @@ description: Initialize a new local Beancount ledger with the auto-bean Codex pl
 Read [common guidance](../../references/common.md#runtime) once for workspace resolution and launcher setup.
 
 1. Select an unambiguous absolute, empty destination; ask if unclear. Exclude the product repository; route existing ledgers to `$auto-bean:auto-bean-migrate`.
-2. Report missing uv/Git with official installation guidance; uv manages Python 3.13/dependencies. Prerequisite installation, global Git identity, MCP configuration, and pushing require explicit requests.
+2. Report missing uv/Git with official installation guidance; uv manages the pinned Python version and dependencies. Prerequisite installation, global Git identity, MCP configuration, and pushing require explicit requests.
 3. Keep EUR/account defaults unless requested otherwise; append `--currency <SYMBOL>` for a requested operating currency:
 
    ```sh
