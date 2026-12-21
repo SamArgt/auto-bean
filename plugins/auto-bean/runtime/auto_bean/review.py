@@ -184,7 +184,8 @@ class ReviewFiles:
 
     def statement(self, source: str) -> dict[str, Any]:
         group = self.read(self.statement_path(source))
-        return next(d for d in group["statements"] if d["source_file"] == source)
+        statements: list[dict[str, Any]] = group["statements"]
+        return next(d for d in statements if d["source_file"] == source)
 
     def status_entry(self, source: str, path: str) -> dict[str, Any]:
         status = load_state(checked_path(self.root, "statements/import-status.yml"))

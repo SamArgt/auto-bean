@@ -94,7 +94,7 @@ def ensure_runtime(
                     "runtime_unhealthy",
                     "Installed runtime failed its tool/import checks.",
                 )
-        except (WorkflowError, OSError):
+        except WorkflowError, OSError:
             shutil.rmtree(environment, ignore_errors=True)
             raise
         atomic_write(marker, key.encode())

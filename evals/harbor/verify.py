@@ -428,7 +428,8 @@ def parsed_source(root: Path, path: str, source: str) -> dict[str, Any]:
         == {d["source_file"] for d in group["statements"]},
         "Parsed group membership differs from status",
     )
-    return next(d for d in group["statements"] if d["source_file"] == source)
+    statements: list[dict[str, Any]] = group["statements"]
+    return next(d for d in statements if d["source_file"] == source)
 
 
 def financial_hashes(root: Path) -> dict[str, str]:

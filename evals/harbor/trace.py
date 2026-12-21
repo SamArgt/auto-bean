@@ -291,7 +291,7 @@ def snapshot_reader(ledger: Path, plugin: Path) -> Callable[[str], str | None]:
                 return None
             # Preserve line endings so tool receipts bind the actual file bytes.
             return candidate.read_bytes().decode("utf-8")
-        except (OSError, UnicodeError):
+        except OSError, UnicodeError:
             return None
 
     return read

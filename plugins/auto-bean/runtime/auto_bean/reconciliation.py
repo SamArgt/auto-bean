@@ -92,13 +92,16 @@ def _load(root: Path) -> tuple[list[Any], list[str], dict[str, str]]:
     return list(entries), [str(e) for e in errors], hashes
 
 
-def _identities(transaction: Any) -> list[tuple[str, str, str, str]]:
+def _identities(transaction: Any) -> list[tuple[object, object, object, object]]:
+    # Keep incomplete metadata so reconciliation can report mismatches.
     identities = []
     for meta in [transaction.meta, *(p.meta or {} for p in transaction.postings)]:
         for prefix in ("", "peer_"):
-            fields = tuple(
-                meta.get(prefix + k)
-                for k in ("source", "source_fingerprint", "account_id", "record_id")
+            fields = (
+                meta.get(prefix + "source"),
+                meta.get(prefix + "source_fingerprint"),
+                meta.get(prefix + "account_id"),
+                meta.get(prefix + "record_id"),
             )
             if any(v is not None for v in fields):
                 identities.append(fields)
