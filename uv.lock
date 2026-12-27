@@ -198,7 +198,7 @@ wheels = [
 
 [[package]]
 name = "auto-bean-dev"
-version = "0.2.88"
+version = "0.2.89"
 source = { virtual = "." }
 
 [package.dev-dependencies]
